@@ -17,7 +17,8 @@ Splunk |
 Elastic |
 Pindrop |
 LexisNexis |
-Event Viewer
+Event Viewer |
+Microsoft Azure
 
 ## Certifications
 Security + |
